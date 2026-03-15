@@ -1,0 +1,6 @@
+A tabela apresentada foi feita com a média aritmética dos tempos de 5 testes para cada caso. A partir dela, evidencia-se os resultados esperados de que:
+
+- BubbleSort é o algoritmo mais lento, sendo da ordem de O(n²).
+- QuickSort e MergeSort com uma ordem mais próxima, ambos perto de O(n log(n)).
+- Mesmo que os algoritmos supracitados tenham uma ordem próxima, fiz um teste seguindo os propostos pela lista.
+  porém com 10⁵ entradas e o QuickSort se mostrou aumentar aos poucos a sua eficiência com relação ao MergeSort.
