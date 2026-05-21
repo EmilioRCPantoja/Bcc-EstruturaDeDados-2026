@@ -1,38 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="5346dec7-e26a-4636-89db-518477f3affa" name="Changes" comment="" />
+    <list default="true" id="5346dec7-e26a-4636-89db-518477f3affa" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/Lista04.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/ListaMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/parte1/ListaDupla.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/parte1/Listateste.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/parte1/NoListaDupla.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/parte2/Musica.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/parte2/Playlist.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista04/Lista04/src/parte2/PlaylistTeste.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/.idea/Lista05.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/Lista05.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/src/src.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/src/src/PilhaMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/src/src/parte1/NoLista.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/src/src/parte1/Pilha.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista05/src/src/parte2/Calc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista06/Lista06.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista06/src/Fila.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista06/src/FilaMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista06/src/FilaVetor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista07/Lista07.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista07/src/ArvoreBinaria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista07/src/ArvoreBinariaMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lista07/src/NoArvore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;EmilioRCPantoja&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/EmilioRCPantoja/Bcc-EstruturaDeDados-2026.git&quot;,
+    &quot;accountId&quot;: &quot;9d06a67c-61f4-4a3c-92d2-7df00976ccbc&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="3Arl6ALn4yoUuwxlTMqb8CVSieI" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/emi/Desktop/BCC2026.1/Estrutura de dados I/Lista03",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ArvoreBinariaMain.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FilaMain.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/emi/Desktop/BCC2026.1/POO II/projeto&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
     </key>
+  </component>
+  <component name="RunManager" selected="Application.ArvoreBinariaMain">
+    <configuration name="ArvoreBinariaMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ArvoreBinariaMain" />
+      <module name="Lista07" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FilaMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="FilaMain" />
+      <module name="Lista06" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ArvoreBinariaMain" />
+        <item itemvalue="Application.FilaMain" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -50,6 +140,17 @@
       <option name="presentableId" value="Default" />
       <updated>1773358391322</updated>
       <workItem from="1773358392693" duration="63000" />
+      <workItem from="1774806230194" duration="157000" />
+      <workItem from="1776358978679" duration="8286000" />
+      <workItem from="1776554558059" duration="27000" />
+      <workItem from="1776623809244" duration="7151000" />
+      <workItem from="1777143618367" duration="3000" />
+      <workItem from="1777143654629" duration="18000" />
+      <workItem from="1777155831453" duration="258000" />
+      <workItem from="1777319966472" duration="760000" />
+      <workItem from="1777401709906" duration="608000" />
+      <workItem from="1777921486986" duration="15000" />
+      <workItem from="1778425044049" duration="23000" />
     </task>
     <servers />
   </component>

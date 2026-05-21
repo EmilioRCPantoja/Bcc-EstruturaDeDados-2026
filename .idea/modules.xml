@@ -3,6 +3,9 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Estrutura de dados I.iml" filepath="$PROJECT_DIR$/Estrutura de dados I.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lista05/Lista05.iml" filepath="$PROJECT_DIR$/Lista05/Lista05.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lista06/Lista06.iml" filepath="$PROJECT_DIR$/Lista06/Lista06.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lista07/Lista07.iml" filepath="$PROJECT_DIR$/Lista07/Lista07.iml" />
     </modules>
   </component>
 </project>
